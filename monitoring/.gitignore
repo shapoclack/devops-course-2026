@@ -1,0 +1,14 @@
+# Docker / мониторинг — данные и секреты не храним
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# временные файлы
+*.log
+*.tmp
+.env
+
+# volumes и дампы не должны попадать в репозиторий
+data/
+volumes/
